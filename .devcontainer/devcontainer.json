@@ -1,0 +1,7 @@
+{
+  "name": "Trial budget and timeline",
+  "image": "mcr.microsoft.com/devcontainers/python:3",
+  "forwardPorts": [8000],
+  "portsAttributes": { "8000": { "label": "Trial budget and timeline", "onAutoForward": "openPreview" } },
+  "postAttachCommand": "python3 build.py && python3 -m http.server 8000"
+}
